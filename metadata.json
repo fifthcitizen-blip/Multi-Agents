@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Agentic Priority Mailroom",
+  "description": "An AI-powered dashboard that monitors incoming emails for specific keywords and attachments, automatically responding with personalized pitches and managing calendar follow-ups.",
+  "requestFramePermissions": []
+}
